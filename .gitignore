@@ -7,3 +7,8 @@ __pycache__/
 .env.docker
 logs/
 .pytest_cache/
+# Generated files
+reports/*.json
+data/processed/
+data/rejected/*.csv
+.vscode/
