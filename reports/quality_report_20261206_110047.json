@@ -1,0 +1,25 @@
+{
+    "report_generated_at": "2026-12-06T11:00:47",
+    "total_checks": 16,
+    "passed_checks": 16,
+    "failed_checks": 0,
+    "overall_status": "PASSED",
+    "checks": {
+        "Customers dataset is not empty": "PASS",
+        "Products dataset is not empty": "PASS",
+        "Orders dataset is not empty": "PASS",
+        "Customer IDs are unique": "PASS",
+        "Product IDs are unique": "PASS",
+        "Order IDs are unique": "PASS",
+        "No missing customer values": "PASS",
+        "No missing product values": "PASS",
+        "No missing order values": "PASS",
+        "Order quantities are positive": "PASS",
+        "Product prices are positive": "PASS",
+        "Order unit prices are positive": "PASS",
+        "Customer references are valid": "PASS",
+        "Product references are valid": "PASS",
+        "Order dates are valid": "PASS",
+        "Total amounts are correct": "PASS"
+    }
+}

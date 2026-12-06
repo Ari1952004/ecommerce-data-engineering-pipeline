@@ -1,0 +1,37 @@
+
+services:
+
+  db:
+    image: postgres:16
+    ports:
+      - "5433:5432"
+    container_name: ecommerce-postgres
+    restart: unless-stopped
+    env_file:
+      - .env.docker
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: ecommerce-pipeline
+    restart: "no"
+    env_file:
+      - .env.docker
+    environment:
+      DB_HOST: db
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./data/rejected:/app/data/rejected
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+
+volumes:
+  postgres_data:
