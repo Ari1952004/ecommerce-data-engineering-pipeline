@@ -194,3 +194,47 @@ GitHub: https://github.com/Ari1952004
 ---
 
 If you find this project useful, feel free to explore the repository and share your feedback.
+
+
+---
+
+## System Architecture
+
+View the complete system architecture:
+
+[Project Architecture Diagram](docs/architecture.md)
+
+## Project Screenshots
+
+### 1. ETL Pipeline Execution
+![ETL Pipeline](docs/screenshots/01-etl-pipeline-success.png)
+
+### 2. Data Quality Validation
+![Data Quality](docs/screenshots/02-data-quality-checks.png)
+
+### 3. PostgreSQL Database
+![PostgreSQL](docs/screenshots/03-postgresql-database.png)
+
+### 4. SQL Monthly Analytics
+![SQL Analytics](docs/screenshots/04-sql-monthly-analytics.png)
+
+### 5. Docker Compose Deployment
+![Docker Compose](docs/screenshots/05-docker-compose.png)
+
+### 6. GitHub Actions CI
+![GitHub Actions](docs/screenshots/06-github-actions-ci.png)
+
+### 7. Docker Hub Image
+![Docker Hub](docs/screenshots/07-docker-hub-image.png)
+
+## Docker Hub
+
+Pull the published Docker image:
+
+```bash
+docker pull ariharapandi/ecommerce-data-pipeline:v1
+```
+
+## GitHub Repository
+
+https://github.com/Ari1952004/ecommerce-data-engineering-pipeline
